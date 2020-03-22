@@ -40,3 +40,4 @@
 * [Flag Icons](https://www.freeflagicons.com/)
   * [Round national flag icons](https://www.freeflagicons.com/buy/round_icon/)
   * [Square flag label](https://www.freeflagicons.com/buy/square_flag_label/)
+  * <a target="_blank" href="https://icons8.com/icons/set/canada-circular">Canada</a>, <a target="_blank" href="https://icons8.com/icons/set/australia-circular">Australia</a> and other icons by <a target="_blank" href="https://icons8.com">Icons8</a>
