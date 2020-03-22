@@ -37,7 +37,9 @@
 ## UI
 
 * [Color Palette](https://coolors.co/1e2023-c6315e-2dc698-ffffff-632d70)
-* [Flag Icons](https://www.freeflagicons.com/)
-  * [Round national flag icons](https://www.freeflagicons.com/buy/round_icon/)
-  * [Square flag label](https://www.freeflagicons.com/buy/square_flag_label/)
-  * <a target="_blank" href="https://icons8.com/icons/set/canada-circular">Canada</a>, <a target="_blank" href="https://icons8.com/icons/set/australia-circular">Australia</a> and other icons by <a target="_blank" href="https://icons8.com">Icons8</a>
+* Flag Icons
+  * [Flag Icons by FreeFlagIcons.com](https://www.freeflagicons.com/)
+    * [Round national flag icons](https://www.freeflagicons.com/buy/round_icon/)
+    * [Square flag label](https://www.freeflagicons.com/buy/square_flag_label/)
+  * [Flag Icons by Icon8](https://icons8.com/icon/pack/flags/color)
+    * <a target="_blank" href="https://icons8.com/icons/set/canada-circular">Canada</a>, <a target="_blank" href="https://icons8.com/icons/set/australia-circular">Australia</a> and other icons by <a target="_blank" href="https://icons8.com">Icons8</a>
