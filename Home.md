@@ -42,9 +42,12 @@
 
 # Troubleshooting
 ## JavaScript
-* [filter()](https://alligator.io/js/filter-array-method/) Array Method in JavaScript
-* JavaScript Array [includes()](https://www.w3schools.com/jsref/jsref_includes_array.asp) Method
+* [`filter()`](https://alligator.io/js/filter-array-method/) Array Method in JavaScript
+* JavaScript Array [`includes()`](https://www.w3schools.com/jsref/jsref_includes_array.asp) Method
 
 
 ## Material UI
-* React Router V4 Implement [NavLink](https://stackoverflow.com/questions/53734659/react-router-v4-implement-navlink-inside-a-listitem-using-material-ui) inside a ListItem using Material UI
+
+## React Router
+* React Router V4 Implement [`NavLink` and `activeClassName`](https://stackoverflow.com/questions/53734659/react-router-v4-implement-navlink-inside-a-listitem-using-material-ui)  inside a ListItem using Material UI
+* [`ActiveClassName`](https://stackoverflow.com/questions/41131450/active-link-with-react-router) is not removed in a `NavLink`
