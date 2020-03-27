@@ -7,7 +7,7 @@
 * Canada [Covid19 Tracker](https://covid19tracker.ca/dist/index.html)
 
 ## API / DATA
-
+* [Covid19API](https://covid19api.com/#details)
 * [RapidAPI](https://rapidapi.com/astsiatsko/api/coronavirus-monitor): Coronavirus Monitor by astsiatsko
 * [GitHub](https://github.com/CSSEGISandData/COVID-19): CSSEGISandData / COVID-19
 * Iban: [country codes](https://www.iban.com/country-codes)
