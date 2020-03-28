@@ -26,7 +26,8 @@
 * Material UI [Community](https://spectrum.chat/material-ui/general/whos-using-material-ui~00e6687a-9b2d-454f-97a6-950d9fde71cf)
 
 ### Best Practice Projects
-
+* [Predict Covid by lachlanjc](https://predictcovid.com/)
+  * [GitHub](https://github.com/lachlanjc/covid19)
 * [GitHub: React Most Wanted](https://github.com/TarikHuber/react-most-wanted/tree/3db8133214e9b08500ba9ea6232c7982a5faaf5a/packages/rmw-shell/src)
 * [Demo](https://www.react-most-wanted.com/)
 
