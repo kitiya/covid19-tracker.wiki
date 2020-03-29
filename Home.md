@@ -62,7 +62,8 @@
 ## JavaScript
 * [`filter()`](https://alligator.io/js/filter-array-method/) Array Method in JavaScript
 * JavaScript Array [`includes()`](https://www.w3schools.com/jsref/jsref_includes_array.asp) Method
-
+* [JS set object key by variable](https://stackoverflow.com/questions/11508463/javascript-set-object-key-by-variable)
+* Axios: Getting '[Cross-Origin](https://github.com/axios/axios/issues/853) Request Blocked' on a GET request
 
 ## Material UI
 
