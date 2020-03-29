@@ -19,6 +19,13 @@
   * [YouTube](https://www.youtube.com/watch?v=pyjOXfz9EXQ) Tutorial
   * [Demo](https://github.com/jMuzsik/quote_and_a_chart)
 
+## Choropleth map
+* [Leaflet: Interactive Choropleth Map](https://leafletjs.com/examples/choropleth/)
+* [Making map on D3 tutorial](https://socialinnovationsimulation.com/2013/07/11/tutorial-making-maps-on-d3/)
+  * [GeoJSON code for Canada](https://raw.githubusercontent.com/mdgnkm/SIG-Map/master/canada.json)
+  * [A D3.js map of Canada and its provinces.](http://codewritingcow.com/d3-js/maps/americas/canada/)
+
+
 ## [Material UI](https://material-ui.com/)
 
 * YoutTube Tutorial by [Code Realm](https://www.youtube.com/playlist?list=PLcCp4mjO-z98WAu4sd0eVha1g-NMfzHZk)
@@ -26,8 +33,10 @@
 * Material UI [Community](https://spectrum.chat/material-ui/general/whos-using-material-ui~00e6687a-9b2d-454f-97a6-950d9fde71cf)
 
 ### Best Practice Projects
+* [Covid-19 in India](https://www.covid19india.org/)
+  * [GitHub repo](https://github.com/covid19india/covid19india-react)
 * [Predict Covid by lachlanjc](https://predictcovid.com/)
-  * [GitHub](https://github.com/lachlanjc/covid19)
+  * [GitHub repo](https://github.com/lachlanjc/covid19)
 * [GitHub: React Most Wanted](https://github.com/TarikHuber/react-most-wanted/tree/3db8133214e9b08500ba9ea6232c7982a5faaf5a/packages/rmw-shell/src)
 * [Demo](https://www.react-most-wanted.com/)
 
