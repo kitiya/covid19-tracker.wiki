@@ -35,6 +35,7 @@
 ### Best Practice Projects
 * [Covid-19 in India](https://www.covid19india.org/)
   * [GitHub repo](https://github.com/covid19india/covid19india-react)
+* [Covid Live @Italy](https://covidlive.it/en)
 * [Predict Covid by lachlanjc](https://predictcovid.com/)
   * [GitHub repo](https://github.com/lachlanjc/covid19)
 * [GitHub: React Most Wanted](https://github.com/TarikHuber/react-most-wanted/tree/3db8133214e9b08500ba9ea6232c7982a5faaf5a/packages/rmw-shell/src)
