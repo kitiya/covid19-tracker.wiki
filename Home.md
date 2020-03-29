@@ -39,11 +39,9 @@
   * [Archivo](https://fonts.google.com/specimen/Archivo?selection.family=Archivo)
 
 ## Best Practice Projects
-* [Covid-19 in India](https://www.covid19india.org/)
-  * [GitHub repo](https://github.com/covid19india/covid19india-react)
+* [Covid-19 @India](https://www.covid19india.org/) | [GitHub repo](https://github.com/covid19india/covid19india-react)
 * [Covid Live @Italy](https://covidlive.it/en)
-* [Predict Covid by lachlanjc](https://predictcovid.com/)
-  * [GitHub repo](https://github.com/lachlanjc/covid19)
+* [Predict Covid by lachlanjc](https://predictcovid.com/) | [GitHub repo](https://github.com/lachlanjc/covid19)
 * [GitHub: React Most Wanted](https://github.com/TarikHuber/react-most-wanted/tree/3db8133214e9b08500ba9ea6232c7982a5faaf5a/packages/rmw-shell/src)
 * [Demo](https://www.react-most-wanted.com/)
 
@@ -59,12 +57,18 @@
 
 
 # Troubleshooting
-## JavaScript
+### JavaScript
 * [`filter()`](https://alligator.io/js/filter-array-method/) Array Method in JavaScript
 * JavaScript Array [`includes()`](https://www.w3schools.com/jsref/jsref_includes_array.asp) Method
 * [JS set object key by variable](https://stackoverflow.com/questions/11508463/javascript-set-object-key-by-variable)
 * Setting [default arguments](https://gomakethings.com/setting-default-arguments-with-javascript-arrow-functions/) with JavaScript arrow functions
+### React
+* React hooks: How do I [update state on a nested object](https://stackoverflow.com/questions/56802815/react-hooks-how-do-i-update-state-on-a-nested-object-with-usestate) with useState()?
+
+### Axios
 * Axios: Getting '[Cross-Origin](https://github.com/axios/axios/issues/853) Request Blocked' on a GET request
+* How to [send multiple requests using axios](https://www.storyblok.com/tp/how-to-send-multiple-requests-using-axios)
+
 
 ## Material UI
 
