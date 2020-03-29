@@ -65,7 +65,7 @@
 ### React
 * React hooks: How do I [update state on a nested object](https://stackoverflow.com/questions/56802815/react-hooks-how-do-i-update-state-on-a-nested-object-with-usestate) with useState()?
 
-### Axios
+### [Axios](https://github.com/axios/axios)
 * Axios: Getting '[Cross-Origin](https://github.com/axios/axios/issues/853) Request Blocked' on a GET request
 * How to [send multiple requests using axios](https://www.storyblok.com/tp/how-to-send-multiple-requests-using-axios)
 
