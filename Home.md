@@ -33,7 +33,10 @@
 * Material UI [Community](https://spectrum.chat/material-ui/general/whos-using-material-ui~00e6687a-9b2d-454f-97a6-950d9fde71cf)
 
 ### Font
-* [Archivo](https://fonts.google.com/specimen/Archivo?selection.family=Archivo)
+* [Changin font family in Material UI](https://stackoverflow.com/questions/48319372/changing-font-family-of-all-material-uiversion-1-components)
+* Google Fonts
+  * [Overpass](https://fonts.google.com/specimen/Overpass?sidebar.open&category=Sans+Serif)
+  * [Archivo](https://fonts.google.com/specimen/Archivo?selection.family=Archivo)
 
 ## Best Practice Projects
 * [Covid-19 in India](https://www.covid19india.org/)
