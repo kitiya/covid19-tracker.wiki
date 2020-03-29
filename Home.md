@@ -32,7 +32,10 @@
   - [Demo](https://codesandbox.io/s/7j9krpx9l1)
 * Material UI [Community](https://spectrum.chat/material-ui/general/whos-using-material-ui~00e6687a-9b2d-454f-97a6-950d9fde71cf)
 
-### Best Practice Projects
+### Font
+* [Archivo](https://fonts.google.com/specimen/Archivo?selection.family=Archivo)
+
+## Best Practice Projects
 * [Covid-19 in India](https://www.covid19india.org/)
   * [GitHub repo](https://github.com/covid19india/covid19india-react)
 * [Covid Live @Italy](https://covidlive.it/en)
