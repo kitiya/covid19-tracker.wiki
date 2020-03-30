@@ -1,6 +1,4 @@
-# Resources
-
-## App
+# App
 
 * [Coronavirus](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6) COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)
 * [WorldoMeter](https://www.worldometers.info/coronavirus/): Coronavirus
@@ -11,7 +9,7 @@
 
 
 
-## API / DATA
+# API / DATA
 * [Postman](https://covid-19-apis.postman.com/) COVID-19 API Resource Center 
 * [NovelCovid API](https://docs.corona.lmao-xd.wtf/version-2) Documentation | [GitHub](https://github.com/NovelCOVID/API) | [Postman Doc](https://documenter.getpostman.com/view/8854915/SzS7R6uu?version=latest#0242154d-49a0-4237-a5a4-6b40c4d0d60e) (version1)
 
@@ -21,21 +19,23 @@
   * [GitHub](https://github.com/CSSEGISandData/COVID-19): CSSEGISandData / COVID-19
   * Iban: [country codes](https://www.iban.com/country-codes)
 
-## [Recharts](http://recharts.org/en-US)
+# [Recharts](http://recharts.org/en-US)
 
 * GitHub: [Recharts](https://github.com/recharts/recharts)
 * Medium: Working with [React and Recharts](https://medium.com/hackernoon/how-to-create-and-deploy-a-create-react-app-with-recharts-the-wikiquotes-api-and-a-data-set-1f3a90fccb2d)
   * [YouTube](https://www.youtube.com/watch?v=pyjOXfz9EXQ) Tutorial
   * [Demo](https://github.com/jMuzsik/quote_and_a_chart)
 
-## Choropleth map
+# Choropleth map
 * [Leaflet: Interactive Choropleth Map](https://leafletjs.com/examples/choropleth/)
 * [Making map on D3 tutorial](https://socialinnovationsimulation.com/2013/07/11/tutorial-making-maps-on-d3/)
   * [GeoJSON code for Canada](https://raw.githubusercontent.com/mdgnkm/SIG-Map/master/canada.json)
   * [A D3.js map of Canada and its provinces.](http://codewritingcow.com/d3-js/maps/americas/canada/)
+* [Mapbox GL JS](https://www.mapbox.com/) | [API](https://docs.mapbox.com/mapbox-gl-js/api/)
+  * Medium: [Mapbox GL JS + React](https://blog.mapbox.com/mapbox-gl-js-react-764da6cc074a)
+  * Medium: [How to use Mapbox GL with React](https://blog.logrocket.com/how-to-use-mapbox-gl/)
 
-
-## [Material UI](https://material-ui.com/)
+# [Material UI](https://material-ui.com/)
 
 * YoutTube Tutorial by [Code Realm](https://www.youtube.com/playlist?list=PLcCp4mjO-z98WAu4sd0eVha1g-NMfzHZk)
   - [Demo](https://codesandbox.io/s/7j9krpx9l1)
