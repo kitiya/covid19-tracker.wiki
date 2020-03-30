@@ -5,6 +5,11 @@
 * [Coronavirus](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6) COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)
 * [WorldoMeter](https://www.worldometers.info/coronavirus/): Coronavirus
 * Canada [Covid19 Tracker](https://covid19tracker.ca/dist/index.html)
+* [Covid-19 @India](https://www.covid19india.org/) | [GitHub repo](https://github.com/covid19india/covid19india-react)
+* [Covid Live @Italy](https://covidlive.it/en)
+* [Predict Covid by lachlanjc](https://predictcovid.com/) | [GitHub repo](https://github.com/lachlanjc/covid19)
+
+
 
 ## API / DATA
 * [Covid19API](https://covid19api.com/#details)
@@ -39,9 +44,6 @@
   * [Archivo](https://fonts.google.com/specimen/Archivo?selection.family=Archivo)
 
 ## Best Practice Projects
-* [Covid-19 @India](https://www.covid19india.org/) | [GitHub repo](https://github.com/covid19india/covid19india-react)
-* [Covid Live @Italy](https://covidlive.it/en)
-* [Predict Covid by lachlanjc](https://predictcovid.com/) | [GitHub repo](https://github.com/lachlanjc/covid19)
 * [GitHub: React Most Wanted](https://github.com/TarikHuber/react-most-wanted/tree/3db8133214e9b08500ba9ea6232c7982a5faaf5a/packages/rmw-shell/src)
 * [Demo](https://www.react-most-wanted.com/)
 
