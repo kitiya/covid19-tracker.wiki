@@ -30,6 +30,10 @@
 * [Simple bar chart](http://recharts.org/en-US/examples/SimpleBarChart)
 * [Custom shape bar chart](http://recharts.org/en-US/examples/CustomShapeBarChart) | [jsfiddle](https://jsfiddle.net/alidingling/rnywhbu8/)
 
+### Line Chart
+* [Biaxial line chart](http://recharts.org/en-US/examples/BiaxialLineChart)
+
+
 ## Choropleth map
 * [Leaflet: Interactive Choropleth Map](https://leafletjs.com/examples/choropleth/)
 * [Making map on D3 tutorial](https://socialinnovationsimulation.com/2013/07/11/tutorial-making-maps-on-d3/)
