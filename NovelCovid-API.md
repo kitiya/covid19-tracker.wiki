@@ -72,7 +72,8 @@
 cases, todayCases, deaths, todayDeaths, recovered, active, critical, casesPerOneMillion, deathsPerOneMillion
 ```
 
-## Version #2: JHU CSSE Data Endpoints (Data from Johns Hopikins University)
+## Version #2: JHU CSSE Data Endpoints
+(Data from Johns Hopikins University)
 
 
 ### [Get All JHU CSSE](https://corona.lmao.ninja/v2/jhucsse) `/v2/jhucsse`
@@ -94,4 +95,48 @@ cases, todayCases, deaths, todayDeaths, recovered, active, critical, casesPerOne
   },
   ...
 ]
+```
+
+### [Get Historical Data](https://corona.lmao.ninja/v2/historical) `v2/historical`
+``` js
+[
+  {
+    "country": "Canada",
+    "province": "alberta",
+    "timeline": {
+      "cases": {
+        "1/22/20": 0,
+        ...
+      },
+      "deaths":{
+        "1/22/20": 0,
+        ...
+      },
+      "recovered":{
+        "1/22/20": 0,
+        ...
+      }
+  }
+  ...
+]
+```
+
+### [Get Historical Data by Country Name](https://corona.lmao.ninja/v2/historical/canada/) `/v2/historical/:country`
+
+### [Get Historical Data by Province Name](https://corona.lmao.ninja/v2/historical/canada/ontario) `/v2/historical/:country/:province`
+
+### [Get Historical Data](https://corona.lmao.ninja/v2/historical/all) `/v2/historical/all`
+```js
+{
+  "cases": {
+    "1/22/20": 555,
+    "1/23/20": 654,
+    ...
+  },
+  "deaths": {
+    "1/22/20": 17,
+    "1/23/20": 18,
+    ...
+  }
+}
 ```
