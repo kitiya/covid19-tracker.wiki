@@ -1,6 +1,8 @@
-## API Summary
+# API
 
-#### [Get Global Totals](https://corona.lmao.ninja/all) `/all`
+## Version#1
+
+### [Get Global Totals](https://corona.lmao.ninja/all) `/all`
 ``` js
 {
   "cases": 737204,
@@ -11,7 +13,7 @@
 }
 ```
 
-#### [Get All Countries Totals](https://corona.lmao.ninja/countries) `/countries`
+### [Get All Countries Totals](https://corona.lmao.ninja/countries) `/countries`
 ```js
 [
   {
@@ -39,7 +41,7 @@
 ]
 ```
 
-#### [Get a Specific Country's Totals](https://corona.lmao.ninja/countries/canada) `/countries/:countryName`
+### [Get a Specific Country's Totals](https://corona.lmao.ninja/countries/canada) `/countries/:countryName`
 ```js
 {
   "country": "Canada",
@@ -64,8 +66,32 @@
 }
 ```
 
-#### [Sort All Countries](https://corona.lmao.ninja/countries?sort=todayCases) `/countries?sort={parameter}`
+### [Sort All Countries](https://corona.lmao.ninja/countries?sort=todayCases) `/countries?sort={parameter}`
 **Query Parameters**
 ```
 cases, todayCases, deaths, todayDeaths, recovered, active, critical, casesPerOneMillion, deathsPerOneMillion
+```
+
+## Version #2: JHU CSSE Data Endpoints (Data from Johns Hopikins University)
+
+
+### [Get All JHU CSSE](https://corona.lmao.ninja/v2/jhucsse) `/v2/jhucsse`
+```js
+[
+  {
+    "country": "Canada",
+    "province": "Alberta",
+    "updatedAt": "2020-03-29 23:13:52",
+    "stats": {
+      "confirmed": 621,
+      "deaths": 2,
+      "recovered": 0
+    },
+    "coordinates": {
+      "latitude": "53.9333",
+      "longitude": "-116.5765"
+    }
+  },
+  ...
+]
 ```
