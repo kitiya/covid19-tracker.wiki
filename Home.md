@@ -32,6 +32,7 @@
 
 ### Line Chart
 * [Biaxial line chart](http://recharts.org/en-US/examples/BiaxialLineChart)
+* [Composed chart with axis labels](http://recharts.org/en-US/examples/ComposedChartWithAxisLabels)
 
 
 ## Choropleth map
