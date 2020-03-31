@@ -6,6 +6,7 @@
 * [Covid-19 @India](https://www.covid19india.org/) | [GitHub repo](https://github.com/covid19india/covid19india-react)
 * [Covid Live @Italy](https://covidlive.it/en)
 * [Predict Covid by lachlanjc](https://predictcovid.com/) | [GitHub repo](https://github.com/lachlanjc/covid19)
+* [ZTM: USA](https://covid19-trkr.herokuapp.com/us-cases)
 
 
 
