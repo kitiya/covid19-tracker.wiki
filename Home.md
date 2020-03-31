@@ -68,6 +68,9 @@
 * JavaScript Array [`includes()`](https://www.w3schools.com/jsref/jsref_includes_array.asp) Method
 * [JS set object key by variable](https://stackoverflow.com/questions/11508463/javascript-set-object-key-by-variable)
 * Setting [default arguments](https://gomakethings.com/setting-default-arguments-with-javascript-arrow-functions/) with JavaScript arrow functions
+* How to [convert object containing Objects into array of objects](https://stackoverflow.com/questions/26795643/how-to-convert-object-containing-objects-into-array-of-objects)
+* [Converting Object to an Array](https://www.samanthaming.com/tidbits/76-converting-object-to-array/)
+
 ### React
 * React hooks: How do I [update state on a nested object](https://stackoverflow.com/questions/56802815/react-hooks-how-do-i-update-state-on-a-nested-object-with-usestate) with useState()?
 
