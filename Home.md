@@ -26,6 +26,9 @@
 * Medium: Working with [React and Recharts](https://medium.com/hackernoon/how-to-create-and-deploy-a-create-react-app-with-recharts-the-wikiquotes-api-and-a-data-set-1f3a90fccb2d)
   * [YouTube](https://www.youtube.com/watch?v=pyjOXfz9EXQ) Tutorial
   * [Demo](https://github.com/jMuzsik/quote_and_a_chart)
+## Bar Chart
+* [Simple bar chart](http://recharts.org/en-US/examples/SimpleBarChart)
+* [Custom shape bar chart](http://recharts.org/en-US/examples/CustomShapeBarChart) | [jsfiddle](https://jsfiddle.net/alidingling/rnywhbu8/)
 
 # Choropleth map
 * [Leaflet: Interactive Choropleth Map](https://leafletjs.com/examples/choropleth/)
