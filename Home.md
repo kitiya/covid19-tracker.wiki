@@ -80,6 +80,7 @@
 
 
 ## Material UI
+* [`useTheme()`](https://stackoverflow.com/questions/47563267/access-the-theme-from-outside-material-ui-component): access the theme from outside material-ui component
 
 ## React Router
 * React Router V4 Implement [`NavLink` and `activeClassName`](https://stackoverflow.com/questions/53734659/react-router-v4-implement-navlink-inside-a-listitem-using-material-ui)  inside a ListItem using Material UI
