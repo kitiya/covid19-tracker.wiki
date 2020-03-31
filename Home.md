@@ -26,11 +26,11 @@
 * Medium: Working with [React and Recharts](https://medium.com/hackernoon/how-to-create-and-deploy-a-create-react-app-with-recharts-the-wikiquotes-api-and-a-data-set-1f3a90fccb2d)
   * [YouTube](https://www.youtube.com/watch?v=pyjOXfz9EXQ) Tutorial
   * [Demo](https://github.com/jMuzsik/quote_and_a_chart)
-## Bar Chart
+### Bar Chart
 * [Simple bar chart](http://recharts.org/en-US/examples/SimpleBarChart)
 * [Custom shape bar chart](http://recharts.org/en-US/examples/CustomShapeBarChart) | [jsfiddle](https://jsfiddle.net/alidingling/rnywhbu8/)
 
-# Choropleth map
+## Choropleth map
 * [Leaflet: Interactive Choropleth Map](https://leafletjs.com/examples/choropleth/)
 * [Making map on D3 tutorial](https://socialinnovationsimulation.com/2013/07/11/tutorial-making-maps-on-d3/)
   * [GeoJSON code for Canada](https://raw.githubusercontent.com/mdgnkm/SIG-Map/master/canada.json)
@@ -51,11 +51,11 @@
   * [Overpass](https://fonts.google.com/specimen/Overpass?sidebar.open&category=Sans+Serif)
   * [Archivo](https://fonts.google.com/specimen/Archivo?selection.family=Archivo)
 
-## Best Practice Projects
+### Best Practice Projects
 * [GitHub: React Most Wanted](https://github.com/TarikHuber/react-most-wanted/tree/3db8133214e9b08500ba9ea6232c7982a5faaf5a/packages/rmw-shell/src)
 * [Demo](https://www.react-most-wanted.com/)
 
-## UI
+# UI
 * [Color Palette](https://coolors.co/1e2023-c6315e-2dc698-ffffff-632d70)
 * Flag Icons
   * [Flag Icons by FreeFlagIcons.com](https://www.freeflagicons.com/)
@@ -65,9 +65,9 @@
     * <a target="_blank" href="https://icons8.com/icons/set/canada-circular">Canada</a>, <a target="_blank" href="https://icons8.com/icons/set/australia-circular">Australia</a> and other icons by <a target="_blank" href="https://icons8.com">Icons8</a>
 
 # Tutorials
-## JavaScript
+### JavaScript
 * [Dynamically sort an array of objects](https://www.sitepoint.com/sort-an-array-of-objects-in-javascript/) in JavaScript
-## React
+### React
 * [Ben Awad: React Hooks Tutorials](https://www.youtube.com/playlist?list=PLN3n1USn4xlmyw3ebYuZmGp60mcENitdM)
 
 
@@ -84,15 +84,22 @@
 ### React
 * React hooks: How do I [update state on a nested object](https://stackoverflow.com/questions/56802815/react-hooks-how-do-i-update-state-on-a-nested-object-with-usestate) with useState()?
 
+### React Router
+* React Router V4 Implement [`NavLink` and `activeClassName`](https://stackoverflow.com/questions/53734659/react-router-v4-implement-navlink-inside-a-listitem-using-material-ui)  inside a ListItem using Material UI
+* [`ActiveClassName`](https://stackoverflow.com/questions/41131450/active-link-with-react-router) is not removed in a `NavLink`
+
+
 ### [Axios](https://github.com/axios/axios)
 * Axios: Getting '[Cross-Origin](https://github.com/axios/axios/issues/853) Request Blocked' on a GET request
 * How to [send multiple requests using axios](https://www.storyblok.com/tp/how-to-send-multiple-requests-using-axios)
 
 
-## Material UI
+### Material UI
 * [`useTheme()`](https://stackoverflow.com/questions/47563267/access-the-theme-from-outside-material-ui-component): access the theme from outside material-ui component
 
-## React Router
-* React Router V4 Implement [`NavLink` and `activeClassName`](https://stackoverflow.com/questions/53734659/react-router-v4-implement-navlink-inside-a-listitem-using-material-ui)  inside a ListItem using Material UI
-* [`ActiveClassName`](https://stackoverflow.com/questions/41131450/active-link-with-react-router) is not removed in a `NavLink`
 
+### Recharts.js
+* [Rotated Axis labels](https://github.com/recharts/recharts/issues/466)
+```jsx
+<XAxis dataKey="name" angle={-45} textAnchor="end" />
+```
