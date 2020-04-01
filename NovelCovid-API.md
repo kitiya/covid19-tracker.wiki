@@ -1,4 +1,4 @@
-# API
+# [API](https://docs.corona.lmao-xd.wtf/)
 
 ## Version#1
 
