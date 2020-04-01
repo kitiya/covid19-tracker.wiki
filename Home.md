@@ -102,6 +102,17 @@
 
 ### Material UI
 * [`useTheme()`](https://stackoverflow.com/questions/47563267/access-the-theme-from-outside-material-ui-component): access the theme from outside material-ui component
+* How to use [pseudo selectors](https://stackoverflow.com/questions/47024404/how-to-use-pseudo-selectors-in-material-ui) in Material UI
+```js
+table: {
+      "& th": {
+        color: theme.palette.dark.main
+      },
+      "& td": {
+        color: theme.palette.dark.main
+      }
+    }
+```
 
 
 ### Recharts.js
