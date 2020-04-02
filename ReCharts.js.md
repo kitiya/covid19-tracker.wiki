@@ -1,0 +1,18 @@
+[Change label font color](https://github.com/recharts/recharts/issues/720)
+```jsx
+// 1st example
+<Bar
+  dataKey="cases"
+  fill="#ec407a"
+  label={{ position: "top", fill: "#666666", fontSize: 14 }}
+></Bar>
+```
+
+```jsx
+// 2nd example
+<Label 
+  angle={270} position='insideLeft' offset={10}
+  value=" TA / Pouls"
+  style={{ textAnchor: 'middle', fontSize: '80%', fill: 'rgba(0, 0, 0, 0.87)' }}
+>
+```
