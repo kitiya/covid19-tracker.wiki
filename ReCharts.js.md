@@ -23,3 +23,11 @@ In your `Line`, `Bar` and `Area` add a `name` attribute. The legend will pick th
 ``` jsx
 <Line name="pv of pages" type="monotone" dataKey="pv" stroke="#8884d8" />
 ```
+
+
+### How do you [display the XAxis with a date format](https://github.com/recharts/recharts/issues/815)
+```jsx
+<XAxis dataKey="name" tickFormatter={this.formatXAxis}/>
+
+formatXAxis = (tickItem) => { // do something to format tick label }
+```
