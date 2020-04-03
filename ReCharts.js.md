@@ -1,4 +1,4 @@
-[Change label font color](https://github.com/recharts/recharts/issues/720)
+### [Change label font color](https://github.com/recharts/recharts/issues/720)
 ```jsx
 // 1st example
 <Bar
@@ -15,4 +15,11 @@
   value=" TA / Pouls"
   style={{ textAnchor: 'middle', fontSize: '80%', fill: 'rgba(0, 0, 0, 0.87)' }}
 >
+```
+
+
+### [Custom legend labels](https://stackoverflow.com/questions/44413185/custom-legend-labels-in-my-rechart-chart) in my rechart chart
+In your `Line`, `Bar` and `Area` add a `name` attribute. The legend will pick this up automatically.
+``` jsx
+<Line name="pv of pages" type="monotone" dataKey="pv" stroke="#8884d8" />
 ```
