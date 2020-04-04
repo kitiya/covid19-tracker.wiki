@@ -25,7 +25,7 @@
 # TODO
 * Material UI [input form](https://codesandbox.io/s/f71wj) example
 * Material UI [Transition](https://codesandbox.io/s/vqp2zl6o9y)
-
+* Material UI [dashboard template](https://github.com/mui-org/material-ui/tree/master/docs/src/pages/getting-started/templates/dashboard)
 
 
 
