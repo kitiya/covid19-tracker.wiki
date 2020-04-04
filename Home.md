@@ -98,6 +98,8 @@ clsx({ foo:true, bar:false, baz:isTrue() });
 ### React Int
 [react-intl](https://github.com/formatjs/react-intl) is part of [FormatJS](https://formatjs.io/). This library provides React components and an API to format dates, numbers, and strings, including pluralization and handling translations.
 
+### [`@material-ui/styles`](https://material-ui.com/styles/basics/)
+
 
 # Tutorials
 ### JavaScript
