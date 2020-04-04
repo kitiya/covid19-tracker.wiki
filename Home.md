@@ -81,7 +81,7 @@
 
 # Other Dependencies
 * [moment.js](https://momentjs.com/docs/)
-
+* [React Intl](https://github.com/formatjs/react-intl) is part of [FormatJS](https://formatjs.io/). This library provides React components and an API to format dates, numbers, and strings, including pluralization and handling translations.
 
 # Tutorials
 ### JavaScript
