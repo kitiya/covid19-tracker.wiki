@@ -85,8 +85,19 @@
 
 
 # Other Dependencies
-* [moment.js](https://momentjs.com/docs/)
-* [React Intl](https://github.com/formatjs/react-intl) is part of [FormatJS](https://formatjs.io/). This library provides React components and an API to format dates, numbers, and strings, including pluralization and handling translations.
+### [moment.js](https://momentjs.com/docs/)
+
+### [clsx](https://www.npmjs.com/package/clsx) 
+* A tiny (229B) utility for constructing className strings conditionally.
+* Also serves as a faster & smaller drop-in replacement for the classnames module.
+* Usage 
+```jsx
+clsx({ foo:true, bar:false, baz:isTrue() });
+```
+
+### React Int
+[react-intl](https://github.com/formatjs/react-intl) is part of [FormatJS](https://formatjs.io/). This library provides React components and an API to format dates, numbers, and strings, including pluralization and handling translations.
+
 
 # Tutorials
 ### JavaScript
