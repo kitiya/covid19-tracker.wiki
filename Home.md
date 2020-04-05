@@ -2,7 +2,9 @@
 
 * [Coronavirus](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6) COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)
 * [WorldoMeter](https://www.worldometers.info/coronavirus/): Coronavirus
-* CBC News: Complaring the [coronavirus curve](https://newsinteractives.cbc.ca/coronaviruscurve/)
+* CBC News: 
+  * [Corona Virus Tracker](https://newsinteractives.cbc.ca/coronavirustracker/)
+  * Complaring the [coronavirus curve](https://newsinteractives.cbc.ca/coronaviruscurve/)
 * Canada [Covid19 Tracker](https://covid19tracker.ca/dist/index.html)
 * [Covid-19 @India](https://www.covid19india.org/) | [GitHub repo](https://github.com/covid19india/covid19india-react)
 * [Covid Live @Italy](https://covidlive.it/en)
