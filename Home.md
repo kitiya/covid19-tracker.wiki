@@ -9,7 +9,13 @@
 * [Covid-19 @India](https://www.covid19india.org/) | [GitHub repo](https://github.com/covid19india/covid19india-react)
 * [Covid Live @Italy](https://covidlive.it/en)
 * [Predict Covid by lachlanjc](https://predictcovid.com/) | [GitHub repo](https://github.com/lachlanjc/covid19)
-* [ZTM: USA](https://covid19-trkr.herokuapp.com/us-cases)
+* USA
+  * [Covid-visualization](http://91-divoc.com/pages/covid-visualization/)** GREAT
+  * Health Data: [COVID-19 Projections](https://covid19.healthdata.org/projections)
+  * [Coronavirus tracked news](https://www.ft.com/coronavirus-latest)
+  * [Covid Tracking Project](https://covidtracking.com/api)
+  * [Covid ActNow](https://covidactnow.org/)
+  * [ZTM: USA](https://covid19-trkr.herokuapp.com/us-cases)
 
 
 
