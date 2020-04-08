@@ -1,6 +1,7 @@
 # App
 
 * [Coronavirus](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6) COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)
+* [Bing: Covid-19 Tracker](https://www.bing.com/covid)
 * [WorldoMeter](https://www.worldometers.info/coronavirus/): Coronavirus
 * CBC News: 
   * [Corona Virus Tracker](https://newsinteractives.cbc.ca/coronavirustracker/)
