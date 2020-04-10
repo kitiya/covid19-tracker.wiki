@@ -11,6 +11,8 @@
 * [Covid Live @Italy](https://covidlive.it/en)
 * [Predict Covid by lachlanjc](https://predictcovid.com/) | [GitHub repo](https://github.com/lachlanjc/covid19)
 * [Deep Knowledge Group](https://www.dkv.global/)
+* ZTM
+  * devcula: [Coronavirus Monitor Map](https://devcula.github.io/corona-monitor/#/map)
 * USA
   * [Covid-visualization](http://91-divoc.com/pages/covid-visualization/)** GREAT
   * Health Data: [COVID-19 Projections](https://covid19.healthdata.org/projections)
