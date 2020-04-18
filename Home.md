@@ -6,6 +6,7 @@
 * CBC News: 
   * [Corona Virus Tracker](https://newsinteractives.cbc.ca/coronavirustracker/)
   * Complaring the [coronavirus curve](https://newsinteractives.cbc.ca/coronaviruscurve/)
+* [Corona Examiner](https://github.com/CaptainChemist/corona-examiner) | [Demo](https://coronaexaminer.codemochi.com/)
 * Canada [Covid19 Tracker](https://covid19tracker.ca/dist/index.html)
 * [Covid-19 @India](https://www.covid19india.org/) | [GitHub repo](https://github.com/covid19india/covid19india-react)
 * [Covid Live @Italy](https://covidlive.it/en)
