@@ -25,9 +25,9 @@
 
 
 # API / DATA
+* [NovelCovid New API](https://corona.lmao.ninja/docs/)
+  * [NovelCovid API](https://docs.corona.lmao-xd.wtf/version-2) Documentation | [GitHub](https://github.com/NovelCOVID/API) | [Postman Doc](https://documenter.getpostman.com/view/8854915/SzS7R6uu?version=latest#0242154d-49a0-4237-a5a4-6b40c4d0d60e) (version1)
 * [Postman](https://covid-19-apis.postman.com/) COVID-19 API Resource Center 
-* [NovelCovid API](https://docs.corona.lmao-xd.wtf/version-2) Documentation | [GitHub](https://github.com/NovelCOVID/API) | [Postman Doc](https://documenter.getpostman.com/view/8854915/SzS7R6uu?version=latest#0242154d-49a0-4237-a5a4-6b40c4d0d60e) (version1)
-
 
 * Archived
   * [Covid19API (no longer works)](https://covid19api.com/#details)
