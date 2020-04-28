@@ -14,7 +14,10 @@
 * [Predict Covid by lachlanjc](https://predictcovid.com/) | [GitHub repo](https://github.com/lachlanjc/covid19)
 * [Deep Knowledge Group](https://www.dkv.global/)
 * ZTM
+  * [ZTM - Covid-19 Coding Challenge](https://github.com/zero-to-mastery/coding_challenge-26)
+  * [Covid Global Hackathon](https://covidglobalhackathon.com/)
   * devcula: [Coronavirus Monitor Map](https://devcula.github.io/corona-monitor/#/map)
+  * [Pie Chart by Status](https://nifty-mcnulty-c1c916.netlify.app/)
 * USA
   * [Covid-visualization](http://91-divoc.com/pages/covid-visualization/)** GREAT
   * Health Data: [COVID-19 Projections](https://covid19.healthdata.org/projections)
