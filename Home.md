@@ -3,6 +3,7 @@
 * [Coronavirus](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6) COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)
 * [Bing: Covid-19 Tracker](https://www.bing.com/covid)
 * [WorldoMeter](https://www.worldometers.info/coronavirus/): Coronavirus
+* [Canada Public Health](https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection.html)
 * CBC News: 
   * [Corona Virus Tracker](https://newsinteractives.cbc.ca/coronavirustracker/)
   * Complaring the [coronavirus curve](https://newsinteractives.cbc.ca/coronaviruscurve/)
